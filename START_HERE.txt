@@ -1,0 +1,44 @@
+PERSONALIZED TRAVEL ITINERARY PLANNER — START HERE
+
+Project supports solo, couple, and group trips; interests and budget preferences; transport choices; daily cost estimates; saved trips; activity editing; trip sharing; and print-to-PDF export.
+
+RECOMMENDED: Python 3.12 and Node.js 18+.
+
+BACKEND (Terminal 1):
+1. Open this project folder in VS Code.
+2. Open Terminal > New Terminal.
+3. Run:
+   cd backend
+   py -3.12 -m venv .venv
+   .\.venv\Scripts\Activate.ps1
+   python -m pip install --upgrade pip
+   python -m pip install -r requirements.txt
+   python -m uvicorn app.main:app --reload --host 127.0.0.1 --port 8000
+4. Keep this terminal open.
+5. Backend docs: http://127.0.0.1:8000/docs
+
+FRONTEND (Terminal 2):
+1. Click the + button in the VS Code terminal panel.
+2. Run:
+   cd frontend
+   npm install
+   npm run dev
+3. Keep this terminal open.
+4. Website: http://localhost:5173
+
+Both terminals must stay open while using the app.
+
+If PowerShell blocks activation, run:
+   Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
+Then activate the .venv again.
+
+Without Supabase credentials, trips are stored in temporary backend memory and are lost when the backend stops. No API keys are required for the local demo mode.
+
+GEMINI AI (OPTIONAL):
+1. Copy backend/.env.example to backend/.env.
+2. Add your Google AI Studio key after GEMINI_API_KEY=.
+3. Restart the backend. Without a key, curated local demo itineraries are used.
+
+GOOGLE MAPS:
+Each activity includes a Google Maps search link. Verify the exact place and
+current details before travelling. Destination photos are illustrative.
